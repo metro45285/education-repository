@@ -1,0 +1,16 @@
+D:\portfolio\course-1\homeworks\homework-7\solution\homework7\homework7\bin\Debug\net10.0\homework7.exe
+D:\portfolio\course-1\homeworks\homework-7\solution\homework7\homework7\bin\Debug\net10.0\homework7.deps.json
+D:\portfolio\course-1\homeworks\homework-7\solution\homework7\homework7\bin\Debug\net10.0\homework7.runtimeconfig.json
+D:\portfolio\course-1\homeworks\homework-7\solution\homework7\homework7\bin\Debug\net10.0\homework7.dll
+D:\portfolio\course-1\homeworks\homework-7\solution\homework7\homework7\bin\Debug\net10.0\homework7.pdb
+D:\portfolio\course-1\homeworks\homework-7\solution\homework7\homework7\obj\Debug\net10.0\homework7.GeneratedMSBuildEditorConfig.editorconfig
+D:\portfolio\course-1\homeworks\homework-7\solution\homework7\homework7\obj\Debug\net10.0\homework7.AssemblyInfoInputs.cache
+D:\portfolio\course-1\homeworks\homework-7\solution\homework7\homework7\obj\Debug\net10.0\homework7.AssemblyInfo.cs
+D:\portfolio\course-1\homeworks\homework-7\solution\homework7\homework7\obj\Debug\net10.0\homework7.csproj.CoreCompileInputs.cache
+D:\portfolio\course-1\homeworks\homework-7\solution\homework7\homework7\obj\Debug\net10.0\homework7.sourcelink.json
+D:\portfolio\course-1\homeworks\homework-7\solution\homework7\homework7\obj\Debug\net10.0\homework7.dll
+D:\portfolio\course-1\homeworks\homework-7\solution\homework7\homework7\obj\Debug\net10.0\refint\homework7.dll
+D:\portfolio\course-1\homeworks\homework-7\solution\homework7\homework7\obj\Debug\net10.0\homework7.pdb
+D:\portfolio\course-1\homeworks\homework-7\solution\homework7\homework7\obj\Debug\net10.0\homework7.genruntimeconfig.cache
+D:\portfolio\course-1\homeworks\homework-7\solution\homework7\homework7\obj\Debug\net10.0\ref\homework7.dll
+D:\portfolio\course-1\homeworks\homework-7\solution\homework7\homework7\obj\Debug\net10.0\homework7.csproj.Up2Date
